@@ -14,7 +14,7 @@
     "@corkspace/db": "workspace:*",
     "@corkspace/shared": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.6",
     "tsx": "^4.23.15"
   },
   "devDependencies": {
