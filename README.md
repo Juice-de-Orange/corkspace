@@ -1,10 +1,10 @@
 # Corkspace
 
+> **Paused.** I'm not developing or supporting this project right now, and the hosted demo is offline. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 **Your own infinite pinboard: notes, documents, checklists, images and links on one canvas, tied
 together with red threads — self-hosted, and everything stays findable.**
-
-**[Try the live demo](https://corkspace-demo.maxlworks.com)** — no sign-up, your own copy of the demo
-board, reset every hour.
 
 ![Zooming into a demo board, adding a note, tying it to another note with a red thread, then searching for “plum” and flying to the recipe](docs/media/hero.gif)
 
@@ -133,8 +133,8 @@ infra            docker-compose, Dockerfiles, nginx
 ```
 
 The decisions behind the canvas engine, the data model and the security rules are in
-[docs/DESIGN.md](docs/DESIGN.md) and the [architecture decision records](docs/adr/). A public
-try-it-yourself instance (guest boards, hourly reset) runs with `DEMO_MODE=on`, see
+[docs/DESIGN.md](docs/DESIGN.md) and the [architecture decision records](docs/adr/). A
+try-it-yourself mode (guest boards, hourly reset) is available with `DEMO_MODE=on`, see
 [docs/demo.md](docs/demo.md).
 
 ## Development
@@ -152,7 +152,7 @@ pnpm verify:full         # verify + security audit + e2e (Playwright, desktop + 
 
 The test layers, coverage gates (engine/shared ≥ 90 %, api ≥ 85 %) and conventions are described
 in [docs/TESTING.md](docs/TESTING.md); the working method — phased plans with hard quality gates
-(tests, coverage, audits) — in [CLAUDE.md](CLAUDE.md). Contributions are welcome — start with
+(tests, coverage, audits) — in [CLAUDE.md](CLAUDE.md). Contribution conventions are in
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Status
